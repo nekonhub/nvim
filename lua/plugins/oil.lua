@@ -38,7 +38,7 @@ return {
     -- vsplit (40 characters width) on left of open bufferss
     -- TODO Need a way to "EQUALALWAYS" the windows to R of Oil window
     vim.keymap.set("n", "<leader>vo", "<C-w><C-h><cmd>40vsplit<CR><cmd>Oil<CR>",
-        { desc = " Open 40 narrow Vsplit parent in Oil" }),
+        { desc = " Open vsplit parent in 40 char narrow window" }),
 
     -- Default Keymaps
     --     ["<CR>"] = "actions.select",

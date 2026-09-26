@@ -38,9 +38,9 @@ vim.opt.smartindent = true -- matches indents for C language
 -- lukas-reineke/indent-blankline.nvim "just works" for me
 
 -- LINE WRAPPING
-vim.opt.wrap = false       -- WRAP set to false because true breaks MARKVIEW
-vim.opt.linebreak = true   -- don't break words
-vim.opt.colorcolumn = "80" -- try to stay within 80 chars
+vim.opt.wrap = false        -- WRAP set to false because true breaks MARKVIEW
+vim.opt.linebreak = true    -- don't break words
+vim.opt.colorcolumn = "100" -- try to stay within 80 chars
 
 -- CURSORLINE and CURSORCOLUMN - be able to spot the cursor quickly
 vim.opt.cursorline = true

@@ -24,8 +24,8 @@ return {
             },
             overrides = function(colors) -- add/modify highlights
                 return {
-                    -- I prefer feinter Comments to merge into background
-                    Comment = { fg = colors.palette.inkBg3 },
+                    -- For feinter Comments to merge into background use inkBg3 or inkBg4
+                    Comment = { fg = colors.palette.gray5 },
                 }
             end,
             background = {    -- map the value of 'background' option to a theme
